@@ -128,7 +128,7 @@ public class ModTextBox extends DimensionalModWidget {
         if (pressed() && focused) {
             Constants.LOG.info("Moving Caret");
             if (ClientModHelper.mouseX() - x - 5 >= ClientModHelper.font().width(text))
-                caretIndex = text.length() + 1;
+                caretIndex = text.length();
             else {
                 for (int i = 1; i < text.length() + 1; i++) {
                     String substring = text.substring(0, i);
